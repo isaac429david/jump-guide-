@@ -1,12 +1,12 @@
 {
-	"geode": "v4.6.0",
+	"geode": "4.6.0",
 	"gd": {
 		"android": "2.2074",
 		"win": "2.2074"
 	},
-	"id": "tu.nombre.jumpguide",
+	"id": "isaac.jumpguide",
 	"name": "Jump Guide",
 	"version": "v1.0.0",
-	"developer": "TuNombre",
+	"developer": "isaac429david",
 	"description": "Guía visual de timing cerca de obstáculos"
 }
